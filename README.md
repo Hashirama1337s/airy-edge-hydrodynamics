@@ -11,37 +11,41 @@ Moki & Julio · 2026 · version 1.0.1
 
 ## In plain words
 
-Holography is a way of modelling a hot plasma with a black hole in one extra dimension (here a flat "black brane" in
-anti-de Sitter space, a curved space-time that acts like a box with a boundary). Stir such a plasma gently, with long, slow ripples, and it flows like a fluid. Physicists write
-that fluid behaviour as a series: one term per power of the ripple's wavenumber (how tightly packed the ripples are).
+**The big question.** Holography models a hot plasma with a black hole in one extra dimension (here a "black
+brane", a black hole stretched flat into a sheet, in anti-de Sitter space, a curved space-time that acts like a box). Stir the plasma gently and it flows like a
+fluid. Physicists write that flow as a series, one term per power of the wavenumber (how tightly packed the ripples
+are). How far can that series be trusted?
 
-Like many series, this one only converges up to some size of wavenumber. Past that size, adding terms no longer helps.
-In 2019 Grozdanov, Kovtun, Starinets and Tadić showed what sets the size: a point where the slow fluid ripple collides
-with one of the plasma's other, faster-decaying ripples. For a plasma in our 3 + 1 dimensional world (d = 4) they located
-that point; for d = 3 it was located in 2022.
+**The picture.** A goat tethered to a stake. The rope must stop short of the nearest bramble bush in any direction, or
+the goat gets tangled, so it grazes a circle; a bush off to the side of the path still limits how far along the path it
+gets. The series is the goat, zero wavenumber the stake, and the bush a trouble spot at a *complex* wavenumber (a + bi,
+where i times i is -1), off the line of real wavenumbers. **Where the picture breaks.** "The circle ends at the nearest
+trouble spot" is a theorem about series, not rope; and we checked that ours is the nearest only at a few dimensions.
 
-![Picture icon](brand/icon-picture.svg) **The idea in one picture.** You can trust a road map only up to the nearest pothole, even if the
-pothole sits off to the side of the road you drive on. Here the "side" is mathematical: the trouble spot sits at a
-*complex* wavenumber (a number with two parts, written a + bi, where i times i is -1), not on any real road. **Where the picture breaks.** A map has no single centre, while this series is built around zero wavenumber, so the limit is a circle
-of trust around zero.
+**The surprise.** In 2019 Grozdanov, Kovtun, Starinets and Tadić showed what the bush is: a point where the slow fluid
+ripple collides with a faster-dying one. They located it for our 3 + 1 dimensional world (d = 4); d = 3 followed in
+2022. The Airy pattern below was known at large dimension too (Emparan, Suzuki and Tanabe 2014; Casalderrey-Solana,
+Herzog and Meiring 2018, at zero wavenumber).
 
-We followed that collision point, which we call c0, from d = 3 up to d = 32768. As d grows it creeps towards a fixed
-spot, at a rate of one over the cube root of d. The coefficient comes from the first complex zero of a combination of
-Airy functions, Ai'^2 - U Ai^2. The formula was derived from the equations, without fitting, by an approximation method
-that gives no error bounds. The Airy turning point itself was known for large-D black holes since 2014 (Emparan, Suzuki,
-Tanabe), and the Airy layer of this black brane at zero wavenumber since 2018; we extend it to complex wavenumber and
-to the collision.
+**What was missing.** The number of dimensions d is a dial, and turning it up makes the equations simpler. As far as
+our dated search found (INSPIRE, arXiv and Zenodo, to 17 November 2026), nobody had published this collision
+point at any d above 4.
+
+**Where we are.** We followed the collision point, c0, from d = 3 to d = 32768. It creeps towards a known fixed spot as
+one over the cube root of d, with a coefficient from the first complex zero of a combination of **Airy functions** (the
+classic wave shape at a turning point). The law was derived without fitting but with no error bounds, and the headline
+forward test was not strictly blind ("At a glance"). Nothing here is proved; checked by our own AI-assisted referee
+seat, not peer reviewed; full limits below.
 
 ![The trouble spot c0 in the plane of complex wavenumber squared, tracked from d = 3 to d = 32768: it arcs over the top of the plane and settles towards the fixed spot -2, where a zoom shows it following the Airy law](figures/c0-track.svg)
 
 *The trouble spot c0 (the collision point that limits the fluid series wherever a full search was made) in the plane of complex wavenumber squared, followed continuously from d = 3 to d = 32768. The line joins the computed points; it is a tracked continuation, checked by a full search for trouble spots only at d = 4 (by others), 256, 512, 1024 and 8192. As d grows, c0 creeps towards the fixed spot qfr^2 = -2 (white ring), which was known before. The zoom shows the end of the track with the leading Airy law -2 + A d^(-1/3) (blue), derived without fitting by an approximation method that gives no error bounds, and drawn for d >= 256; the law is a large-d statement and is not meant to work at small d.*
 
-Why "d = 32768"? The equations can be solved for any number of dimensions d. d = 4 is a plasma in our 3 + 1
-dimensional world and d = 3 a flat, two-dimensional one; thousands of dimensions are a mathematical lever that makes the
-equations simpler, and they test the formula where it should be best.
+**Why it matters.** It suggests how far the fluid picture of such a plasma reaches at large d, and gives a simple
+large-d formula (formal, no error bounds) for a point computed before only at d = 3 and 4.
 
-Every scored prediction was written down and hashed before its answer was read, except where the scorecards flag
-otherwise. That exception matters for the headline test (see "At a glance"). Failures are listed as failures.
+**If you want to build on this.** `python code/airy_constants.py` (mpmath, about 2 seconds) prints the Airy constants
+and how far the leading law misses the computed points at d = 8192, 16384 and 32768.
 
 ## At a glance
 
