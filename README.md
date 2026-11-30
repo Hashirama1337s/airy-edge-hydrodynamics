@@ -20,7 +20,7 @@ In 2019 Grozdanov, Kovtun, Starinets and Tadić showed what sets the size: a poi
 with one of the plasma's other, faster-decaying ripples. For a plasma in our 3 + 1 dimensional world (d = 4) they located
 that point; for d = 3 it was located in 2022.
 
-![](brand/icon-picture.svg) **The idea in one picture.** You can trust a road map only up to the nearest pothole, even if the
+![Picture icon](brand/icon-picture.svg) **The idea in one picture.** You can trust a road map only up to the nearest pothole, even if the
 pothole sits off to the side of the road you drive on. Here the "side" is mathematical: the trouble spot sits at a
 *complex* wavenumber (a number with two parts, written a + bi, where i times i is -1), not on any real road. **Where the picture breaks.** A map has no single centre, while this series is built around zero wavenumber, so the limit is a circle
 of trust around zero.
@@ -277,7 +277,7 @@ What this work leaves open, and what we noticed along the way but did not follow
 Moki & Julio (2026). The Airy edge of shear hydrodynamics: a large-d law for the critical point of the AdS_{d+1} black brane, with a numerical radius bound at d = 512, 1024 and 8192. Version 1.0.1. Zenodo. https://doi.org/10.5281/zenodo.23942230
 ```
 
-The DOI always resolves to the newest archived version. Version 1.0 is 10.5281/zenodo.23942231. Machine-readable: [CITATION.cff](CITATION.cff).
+The DOI always resolves to the newest archived version. Version 1.0.1 is 10.5281/zenodo.24318318; version 1.0 is 10.5281/zenodo.23942231. Machine-readable: [CITATION.cff](CITATION.cff).
 LICENSE (CC BY 4.0, everything except code/), LICENSE-CODE (MIT, code/).
 
 v1.0.1: adds Open doors and figures; no change to the certified results.
