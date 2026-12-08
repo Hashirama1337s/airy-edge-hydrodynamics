@@ -11,41 +11,58 @@ Moki & Julio · 2026 · version 1.0.1
 
 ## In plain words
 
-**The big question.** Holography models a hot plasma with a black hole in one extra dimension (here a "black
-brane", a black hole stretched flat into a sheet, in anti-de Sitter space, a curved space-time that acts like a box). Stir the plasma gently and it flows like a
-fluid. Physicists write that flow as a series, one term per power of the wavenumber (how tightly packed the ripples
-are). How far can that series be trusted?
+**The question.** Holography models a hot plasma with a black hole in one extra dimension (here a "black brane", a
+black hole stretched flat into a sheet, in anti-de Sitter space, a curved space-time that acts like a box). Stir the
+plasma gently and it flows like a fluid. Physicists write that flow as a series, one term per power of the wavenumber
+(how tightly packed the ripples are). How far can that series be trusted, and where does that limit go as the number
+of dimensions d is turned up?
 
-**The picture.** A goat tethered to a stake. The rope must stop short of the nearest bramble bush in any direction, or
+**The analogy.** A goat tethered to a stake. The rope must stop short of the nearest bramble bush in any direction, or
 the goat gets tangled, so it grazes a circle; a bush off to the side of the path still limits how far along the path it
 gets. The series is the goat, zero wavenumber the stake, and the bush a trouble spot at a *complex* wavenumber (a + bi,
-where i times i is -1), off the line of real wavenumbers. **Where the picture breaks.** "The circle ends at the nearest
-trouble spot" is a theorem about series, not rope; and we checked that ours is the nearest only at a few dimensions.
+where i times i is -1), off the line of real wavenumbers. Where the picture breaks: "the circle ends at the nearest
+trouble spot" is a theorem about series, not rope, and we checked that our bush is the nearest one only at a few
+dimensions.
 
-**The surprise.** In 2019 Grozdanov, Kovtun, Starinets and Tadić showed what the bush is: a point where the slow fluid
-ripple collides with a faster-dying one. They located it for our 3 + 1 dimensional world (d = 4); d = 3 followed in
-2022. The Airy pattern below was known at large dimension too (Emparan, Suzuki and Tanabe 2014; Casalderrey-Solana,
-Herzog and Meiring 2018, at zero wavenumber).
+**The surprise.** The bush is a collision: a point where the slow fluid ripple meets a faster-dying one. Grozdanov,
+Kovtun, Starinets and Tadić showed this in 2019 and located it for our 3 + 1 dimensional world (d = 4); d = 3 followed
+in 2022. Followed to large d, the collision point creeps towards a fixed spot as one over the cube root of d, with a
+coefficient from the first complex zero of a combination of **Airy functions** (the classic wave shape at a turning
+point). The Airy pattern itself was known at large dimension (Emparan, Suzuki and Tanabe 2014; Casalderrey-Solana,
+Herzog and Meiring 2018, at zero wavenumber), and the fixed spot was found in earlier work (2023).
 
-**What was missing.** The number of dimensions d is a dial, and turning it up makes the equations simpler. As far as
-our dated search found (INSPIRE, arXiv and Zenodo, to 17 November 2026), nobody had published this collision
-point at any d above 4.
+**What nobody knew.** The number of dimensions d is a dial, and turning it up makes the equations simpler. As far as
+our dated search found (INSPIRE, arXiv and Zenodo, to 17 November 2026), nobody had published this collision point at
+any d above 4.
 
-**Where we are.** We followed the collision point, c0, from d = 3 to d = 32768. It creeps towards a known fixed spot as
-one over the cube root of d, with a coefficient from the first complex zero of a combination of **Airy functions** (the
-classic wave shape at a turning point). The law was derived without fitting but with no error bounds, and the headline
-forward test was not strictly blind ("At a glance"). Nothing here is proved; checked by our own AI-assisted referee
-seat, not peer reviewed; full limits below.
-
-![The trouble spot c0 in the plane of complex wavenumber squared, tracked from d = 3 to d = 32768: it arcs over the top of the plane and settles towards the fixed spot -2, where a zoom shows it following the Airy law](figures/c0-track.svg)
-
-*The trouble spot c0 (the collision point that limits the fluid series wherever a full search was made) in the plane of complex wavenumber squared, followed continuously from d = 3 to d = 32768. The line joins the computed points; it is a tracked continuation, checked by a full search for trouble spots only at d = 4 (by others), 256, 512, 1024 and 8192. As d grows, c0 creeps towards the fixed spot qfr^2 = -2 (white ring), which was known before. The zoom shows the end of the track with the leading Airy law -2 + A d^(-1/3) (blue), derived without fitting by an approximation method that gives no error bounds, and drawn for d >= 256; the law is a large-d statement and is not meant to work at small d.*
+**Where we are.** We followed the collision point, c0, from d = 3 to d = 32768. The Airy law was derived without
+fitting but with no error bounds, so nothing here is proved. Predictions and pass bars were sealed (hashed) before the
+answers were read. A no-fit model built from the same derivation predicted c0 at d = 8192, 16384 and 32768 to
+8.1e-6, 2.6e-6 and 8.2e-7, but that test was not strictly blind: the model's form was shaped while watching d up to
+4096, and the computed answers were already on disk. A numerical census places the reach of the series within a thin
+band just below |c0| at d = 512, 1024 and 8192 (one solver family). Below the edge, re-summed series matched separately
+computed ripples in 17 of 17 and 16 of 16 sealed cells at d = 3 to 6. The misses stay on the record: several sealed
+tests FAILED (DYN1 P1 and P2, DYN1b P5, THEORY T4 as sealed, RC2, and RC3 P2 under the nearest-pair reading), the
+radius repair test RC3R was VOID, and SHEAR C1 printed FAILED/INCOMPLETE because of a scorer key bug. Checked by a
+separately briefed referee seat of the same lab, not peer reviewed; full limits below.
 
 **Why it matters.** It suggests how far the fluid picture of such a plasma reaches at large d, and gives a simple
 large-d formula (formal, no error bounds) for a point computed before only at d = 3 and 4.
 
-**If you want to build on this.** `python code/airy_constants.py` (mpmath, about 2 seconds) prints the Airy constants
-and how far the leading law misses the computed points at d = 8192, 16384 and 32768.
+**Magic-trick line.** Turn the dimension dial up to 32768 and the edge of the fluid picture walks towards a fixed spot
+on a schedule written by the Airy function: there the computed distance is 0.1720, and the law alone, with nothing
+fitted, gives 0.1718.
+
+**Ceiling line.** One channel (shear, sideways flow), one background, a formal law with no error bounds, and the
+nearest-trouble-spot check made only at a few dimensions; the sound channel and the further rungs of the Airy ladder
+are open.
+
+If you want to build on this, run `python code/airy_constants.py` (mpmath, about 2 seconds): it prints the Airy
+constants and how far the leading law misses the computed points at d = 8192, 16384 and 32768.
+
+![The trouble spot c0 in the plane of complex wavenumber squared, tracked from d = 3 to d = 32768: it arcs over the top of the plane and settles towards the fixed spot -2, where a zoom shows it following the Airy law](figures/c0-track.svg)
+
+*The trouble spot c0 (the collision point that limits the fluid series wherever a full search was made) in the plane of complex wavenumber squared, followed continuously from d = 3 to d = 32768. The line joins the computed points; it is a tracked continuation, checked by a full search for trouble spots only at d = 4 (by others), 256, 512, 1024 and 8192. As d grows, c0 creeps towards the fixed spot qfr^2 = -2 (white ring), which was known before. The zoom shows the end of the track with the leading Airy law -2 + A d^(-1/3) (blue), derived without fitting by an approximation method that gives no error bounds, and drawn for d >= 256; the law is a large-d statement and is not meant to work at small d.*
 
 ## At a glance
 
