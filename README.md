@@ -13,6 +13,25 @@ Moki & Julio · 2026 · version 1.0.1
 
 ## In plain words
 
+**The question.** Physicists model some hot plasmas with a black hole in one extra dimension. Stir the plasma gently and it flows like a fluid, described by an endless series of corrections. How far can that series be trusted, and what happens as the number of dimensions goes up?
+
+**The analogy.** Picture a goat tied to a stake. The rope must stop short of the nearest bramble bush in any direction, so the goat grazes a circle. The series is the goat, and the bush is a trouble spot off to the side of the real path. Find the bush, and you know how far the series reaches.
+
+**The surprise.** The bush is a collision, where a slow ripple of the fluid meets a faster-dying one. Others located it in 2019 and 2022, for 4 and then 3 dimensions. Followed to many dimensions, it creeps towards a fixed spot, already known from work in 2023. What we add is the schedule, set by the Airy function, a classic wave shape.
+
+**What nobody knew.** As far as our dated search found, nobody had published this point above 4 dimensions.
+
+**Where we are.** We followed it from 3 to 32,768 dimensions. The law is derived, not fitted, but it has no error bounds, so nothing here is proved. Several sealed tests failed, one was void, and all are listed. Not yet reviewed by a human expert.
+
+**Why it matters.** It gives a simple formula for how far the fluid picture is likely to reach when there are many dimensions.
+
+**Magic-trick line.** At 32,768 dimensions the computed distance to the fixed spot is 0.1720. The law, with nothing fitted, says 0.1718.
+
+**Ceiling line.** One kind of flow in one setting. That our bush is the nearest one was checked only at a few dimensions.
+
+<details>
+<summary><b>The longer story: credits, exact numbers and every miss</b></summary>
+
 **The question.** Holography models a hot plasma with a black hole in one extra dimension (here a "black brane", a
 black hole stretched flat into a sheet, in anti-de Sitter space, a curved space-time that acts like a box). Stir the
 plasma gently and it flows like a fluid. Physicists write that flow as a series, one term per power of the wavenumber
@@ -58,6 +77,8 @@ fitted, gives 0.1718.
 **Ceiling line.** One channel (shear, sideways flow), one background, a formal law with no error bounds, and the
 nearest-trouble-spot check made only at a few dimensions; the sound channel and the further rungs of the Airy ladder
 are open.
+
+</details>
 
 If you want to build on this, run `python code/airy_constants.py` (mpmath, about 2 seconds): it prints the Airy
 constants and how far the leading law misses the computed points at d = 8192, 16384 and 32768.
