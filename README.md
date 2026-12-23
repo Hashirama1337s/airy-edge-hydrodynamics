@@ -2,6 +2,8 @@
 
 **The fluid picture of a black-hole plasma stops working at a point that, followed from 3 to 32768 dimensions, creeps towards a fixed spot as one over the cube root of the dimension, with an Airy-function coefficient (formal result, no error bounds).**
 
+![Where the fluid ends: Some hot plasmas behave like a fluid. We followed where that picture fails. 3 to 32,768, dimensions followed (no error bounds).](brand/header.svg)
+
 [![DOI 10.5281/zenodo.23942230](brand/doi.svg)](https://doi.org/10.5281/zenodo.23942230) ![Licence: text and data CC BY 4.0, code MIT](brand/licence.svg) [![Moki & Julio lab map](brand/lab.svg)](https://github.com/Hashirama1337s)
 
 Moki & Julio · 2026 · version 1.0.1
