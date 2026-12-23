@@ -172,8 +172,8 @@ the null N1 could not fail as scored.
 
 Selecting d^(-1/3) after DYN1, a four-parameter fit (limit plus d^(-1/3), d^(-2/3), d^(-1) terms) on d = 512..4096 predicted c0 at
 d = 8192, 16384 and 32768. All three held, about 20 times inside the bars (Table 2). A seven-point refit gives the limit
-q2 = -2.00055 - 0.00003i, wfr = 1.00017i (P4 held). P6 (blind value closer to the d^(-1/3) family than to a rival d^(-1/2) family at
-d = 32768) held by factors 40 (q2) and 63 (wfr), but P6 and the rival were sealed after the blind values were on disk. P5 (census at
+q2 = -2.00055 - 0.00003i, wfr = 1.00017i (P4 held). P6 (blind value closer to the d^(-1/3) family than to an alternative d^(-1/2) family at
+d = 32768) held by factors 40 (q2) and 63 (wfr), but P6 and the alternative were sealed after the blind values were on disk. P5 (census at
 d = 512 and 1024) FAILED: at d = 1024 an annulus 1.937 < |q2| < 1.967 was left uncertified (closed later by BAR-RC, Section 5.1).
 Monodromy at three loop radii shows a genuine square-root branch point at d = 1024 and 8192: the loop sends the hydro root to the
 other member of the colliding pair, with a separation growing close to sqrt(r).
@@ -564,7 +564,7 @@ one-digit typo; a numerical error cannot be excluded.
 
 [EST15 s.5] argues that the 1/D expansion for decoupling modes "does not converge but is instead only asymptotic". Our coefficient
 growth confirms divergence for these two modes, and their non-perturbative floor matches the bare-series optimal truncation at
-d = 8 for the shear pole (truncation errors 2.5e-5..4.5e-2); the resummation beats that floor, and for this mode it is unambiguous
+d = 8 for the shear pole (truncation errors 2.5e-5..4.5e-2); the resummation goes below that floor, and for this mode it is unambiguous
 (Borel poles on the negative axis). [EST15 s.6] notes that the large-n expansion "does not afford a larger regime of applicability"
 than hydrodynamics; our data do not address that statement beyond the cells above.
 

@@ -63,7 +63,7 @@ qfr^2 for the critical point and relative for the poles.
 | BAR-DYN1 N1 | null | HOLDS (cannot fail) | - |
 | BAR-DYN1b P1-P4 | fit predictions at d = 8192, 16384, 32768; refit limit | HOLD | 4.2e-5 .. 2.8e-4, about 20x inside bars |
 | BAR-DYN1b P5 | census at d = 512, 1024 | FAILED | d = 1024 annulus uncertified |
-| BAR-DYN1b P6 | closer to d^(-1/3) family than rival | HOLDS | sealed after blind values were on disk |
+| BAR-DYN1b P6 | closer to d^(-1/3) family than the alternative | HOLDS | sealed after blind values were on disk |
 | BAR-THEORY T1 | parameter-free model A | HOLDS | 8.1e-6 .. 8.2e-7; independence by self-report; form shaped on d <= 4096 |
 | BAR-THEORY T2, T3, T5 | calibrated model; residual exponent; on-sheet branch point | HOLD | 9.7e-8 .. 1.8e-8; 1.02; swap at 8192 |
 | BAR-THEORY T4 / T4' | 4/d relation within 0.05 / monotone, near 0.069 | FAILED (mis-set before data) / HOLDS | 0.0688 at d = 32768 |
